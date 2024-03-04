@@ -5,6 +5,7 @@ Each page is a body of the layout.
 Each page is a React component.
 
 The different pages are:
+
 1- **Home page**: (https://github.com/Cath2Bcn/tusfotos/blob/master/src/pages/Home/Home.jsx)
 This page would let the user:
 -- specify the localization from where the app will take the fotos (AWs, local)
