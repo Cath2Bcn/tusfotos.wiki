@@ -7,6 +7,8 @@ The layout is composed by:
 3- a body for each page
 4- a footer
 
+The Layout and each part of the layout (but the navbar) is a React component.
+
 It would have a second navbar with the selection criteria types (date, hashtag).
 To select one of these options, it should dropdown to let the user to modify the selection criteria (date, hashtags).
 
