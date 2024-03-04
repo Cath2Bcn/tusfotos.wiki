@@ -1,1 +1,2 @@
-[./src/routes/Routas.jsx](./src/routes/Routas.jsx)
+https://github.com/Cath2Bcn/tusfotos/tree/master/src/routes
+
