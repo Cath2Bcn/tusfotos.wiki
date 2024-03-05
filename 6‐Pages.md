@@ -10,7 +10,8 @@ The different pages are:
 This page would let the user:
 -- specify the localization from where the app will take the fotos (AWs, local)
 -- specify criteria to select fotos (date, hashtags)
-There is a submit button to launch the selection in a database (right now simulated by the JSON file) and to navigate to the Grid.
+There is a submit button to save the selection in a database (right now simulated by the JSON file) and to navigate to the Grid.
+Instead of saving data in a DB, maybe it could be better to use a hook useMemo() because they will not change along the use in the web.
 
 2- **Grid Page**: (https://github.com/Cath2Bcn/tusfotos/blob/master/src/pages/GridFotos/GridFotos.jsx)
 This page would display the set of fotos in a grid. Right now, fotos are hardcoded in the page.
