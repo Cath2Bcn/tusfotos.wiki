@@ -17,3 +17,6 @@ flowchart LR
 
 
 ![Mapa Git](/Imagenes/mapagit.jpeg){.lightbox}
+
+
+/home/cath/Desktop/saudlari.github.io/Imagenes/about.png
