@@ -20,3 +20,5 @@ flowchart LR
 
 
 /home/cath/Desktop/saudlari.github.io/Imagenes/about.png
+![about](https://github.com/Cath2Bcn/tusfotos/assets/154472312/e1670c91-9ad5-45f1-a1a0-b70ea160fe5b)
+
